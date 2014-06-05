@@ -12,11 +12,11 @@ This is where you limit based on tags and tag values so `'tag = val'`
 Maybe if solr is in the mix it would look like `solr('bla bla bla')`  (not sure what bla does but it is cool in solr)
 
 ###### series_expr:
-series_name1 [WHERE <condition_expr>] [ GROUP BY <group_expr>] [[,<series_expr>] [,...]
+`series_name1 [WHERE <condition_expr>] [ GROUP BY <group_expr>] [[,<series_expr>] [,...]`
 
 ###### time_expr:
-relative: e.g. 5d ago, 1m ago 
-absolute: unix_milliseconds, formatted datetime
+* relative: e.g. `5d ago`, `1m ago` 
+* absolute: unix_milliseconds, formatted datetime
 
 ### Considerations:
 ORDER BY - Default would be to order by time ASC, DESC. The other possibility is to order by value.
