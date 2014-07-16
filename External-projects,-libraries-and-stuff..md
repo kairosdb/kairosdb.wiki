@@ -14,4 +14,6 @@ I want to keep track of all the external libraries and plugins created to suppor
 * [Collectd plugin for KairosDB](https://github.com/gregdurham/collectd-kairosdb)
 
 ### Visualization Tools
+* [Graphana](http://grafana.org/) - Pull request for Kairos plugin
 * [Cubism.js](http://square.github.io/cubism/)
+* [facette.io](http://facette.io/)
