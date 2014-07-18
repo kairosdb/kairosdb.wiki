@@ -3,6 +3,7 @@ I want to keep track of all the external libraries and plugins created to suppor
 ### KairosDB Plugins
 * [Carbon protocol plugin for KairosDB](https://github.com/brianhks/kairos-carbon)
 * [Kafka reader - reads metrics from a kafka queue](https://github.com/brianhks/kairos-kafka)
+* [RabitMQ reader - reads from RabitMQ](https://github.com/hugocore/kairosdb-rabbitmq)
 
 ### Client Libraries
 * [Yammer metrics library plugin for KairosDB](https://github.com/tomvandenberge/metrics-kairosdb)
