@@ -19,3 +19,5 @@ I want to keep track of all the external libraries and plugins created to suppor
 * [Graphana](http://grafana.org/) - Pull request for Kairos plugin
 * [Cubism.js](http://square.github.io/cubism/)
 * [facette.io](http://facette.io/)
+* [Keen dashboard templates](http://keen.github.io/dashboards/)
+* [Dygraphs](http://dygraphs.com/)
