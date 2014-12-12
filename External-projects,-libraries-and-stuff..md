@@ -10,14 +10,25 @@ I want to keep track of all the external libraries and plugins created to suppor
 * [Python client](https://github.com/pcn/pyKairosDB)
 * [Java Client](https://github.com/proofpoint/kairosdb-client)
 * [metrics-kairosdb](https://github.com/burtonator/metrics-kairosdb)
+* [A node.js KairosDB client](https://www.npmjs.com/package/kairosdb)
 
 ### Collector Libraries
 * [TCollector - collects system stats](https://github.com/OpenTSDB/tcollector) - uses telnet protocol
 * [Collectd plugin for KairosDB](https://github.com/gregdurham/collectd-kairosdb) - uses telnet protocol
 
 ### Visualization Tools
-* [Graphana](http://grafana.org/) - Pull request for Kairos plugin
+* [Graphana](http://grafana.org/) - A plugin for KairosDB exists (see below)
+* [KairosDB datasource for Grafana dashboard](https://github.com/Kratos-ISE/grafana-kairosdb-datasource-plugin) - combine the awesome Grafana dashboard with the power of KairosDB
 * [Cubism.js](http://square.github.io/cubism/)
 * [facette.io](http://facette.io/)
 * [Keen dashboard templates](http://keen.github.io/dashboards/)
 * [Dygraphs](http://dygraphs.com/)
+
+
+### Business Intelligence & Reporting
+* [KairosDB datasource plugin for BIRT business Intelligence & reporting tool](https://github.com/Kratos-ISE/birt-kairosdb-datasource-plugin) - use data from KairosDB within regular BI reports and executive dashboards. It includes parametrized time range (in natural language thanks to natty) and tags.  
+
+
+### Papers about KairosDB
+* [Sacalability and robustness of TS databases](http://www.koziolek.de/docs/Goldschmidt2014-IEEE-CLOUD-preprint.pdf), T. Goldschmidt et al.
+
