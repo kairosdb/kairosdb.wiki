@@ -20,7 +20,7 @@ I want to keep track of all the external libraries and plugins created to suppor
 * [Grafana](http://grafana.org/) - A plugin for KairosDB exists (see below)
 * [KairosDB datasource for Grafana dashboard](https://github.com/Kratos-ISE/grafana-kairosdb-datasource-plugin) - combine the awesome Grafana dashboard with the power of KairosDB
 * [Cubism.js](http://square.github.io/cubism/)
-* [facette.io](http://facette.io/)
+* [facette.io](http://facette.io/) - [Pull request](https://github.com/facette/facette/pull/153) for KairosDB connector
 * [Keen dashboard templates](http://keen.github.io/dashboards/)
 * [Dygraphs](http://dygraphs.com/)
 
