@@ -27,9 +27,13 @@ How do you know if what you are planning is going to be fast enough?  From our e
 
 ## Profile Query:
 There are a set of metrics you can use to find out what portion of your query is taking the longest.
+
 **kairosdb.http.request_time** - Measures the entire time it takes to receive, parse and process a query which also includes writing the response to a temp file as json.  You will have to filter on the tag 'request' and set the value to '/datapoints/query'.
+
 **kairosdb.http.query_time** - Measures the time it takes to send the query to the backend and be processed.
+
 **kairosdb.datastore.query_time** - Measures how long the datastore takes to process the query.  Does not include time it takes to aggregate the data.
+
 **kairosdb.datastore.cassandra.key_query_time** - Measures how long it takes to query the row key information.
 
 Each of the above metrics are reported each time a query is made to the backend.  Each metric is decreasing in the amount of work it is measuring.  So If I want to know how long it takes to read the data out of Cassandra I could take the kairosdb.datastore.query_time and subtract out the key_query_time.
