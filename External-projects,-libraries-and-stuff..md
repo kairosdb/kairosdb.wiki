@@ -11,6 +11,7 @@ I want to keep track of all the external libraries and plugins created to suppor
 * [Java Client](https://github.com/proofpoint/kairosdb-client)
 * [metrics-kairosdb](https://github.com/burtonator/metrics-kairosdb)
 * [A node.js KairosDB client](https://www.npmjs.com/package/kairosdb)
+* [PHP Client](https://github.com/danibrutal/KairosDB-Client)
 
 ### Collector Libraries
 * [TCollector - collects system stats](https://github.com/OpenTSDB/tcollector) - uses telnet protocol
