@@ -1,16 +1,18 @@
 I want to keep track of all the external libraries and plugins created to support or enhance KairosDB
 
 ### KairosDB Plugins
-* [Carbon protocol plugin for KairosDB](https://github.com/brianhks/kairos-carbon)
+* [Carbon protocol plugin for KairosDB](https://github.com/kairosdb/kairos-carbon)
 * [Kafka reader - reads metrics from a kafka queue](https://github.com/brianhks/kairos-kafka)
-* [RabitMQ reader - reads from RabitMQ](https://github.com/hugocore/kairosdb-rabbitmq)
+* [RabbitMQ reader - reads from RabbitMQ](https://github.com/hugocore/kairosdb-rabbitmq)
+* [Trident KairosDB State - Trident State Implementation for KairosDB](https://github.com/BrightTag/trident-kairosdb) and [trident-kairosdb-plugin - KairosDB Plugin for Storm-Trident Custom Data Types](https://github.com/BrightTag/trident-kairosdb-plugin)
+* [Riemann protobuf input for KairosDB](https://github.com/csm/kairosdb-riemann-input)
 
 ### Client Libraries
 * [Yammer metrics library plugin for KairosDB](https://github.com/tomvandenberge/metrics-kairosdb)
 * [Python client](https://github.com/pcn/pyKairosDB)
 * [Java Client](https://github.com/proofpoint/kairosdb-client)
 * [metrics-kairosdb](https://github.com/burtonator/metrics-kairosdb)
-* [A node.js KairosDB client](https://www.npmjs.com/package/kairosdb)
+* [node.js KairosDB client](https://www.npmjs.com/package/kairosdb)
 * [PHP Client](https://github.com/danibrutal/KairosDB-Client)
 
 ### Collector Libraries
