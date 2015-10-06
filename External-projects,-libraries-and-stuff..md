@@ -4,6 +4,7 @@ I want to keep track of all the external libraries and plugins created to suppor
 * [Carbon protocol plugin for KairosDB](https://github.com/kairosdb/kairos-carbon)
 * [Kafka reader - reads metrics from a kafka queue](https://github.com/brianhks/kairos-kafka)
 * [RabbitMQ reader - reads from RabbitMQ](https://github.com/hugocore/kairosdb-rabbitmq)
+* [RabbitMQ reader #2](https://github.com/FrEaKmAn/kairosdb-rabbitmq)
 * [Trident KairosDB State - Trident State Implementation for KairosDB](https://github.com/BrightTag/trident-kairosdb) and [trident-kairosdb-plugin - KairosDB Plugin for Storm-Trident Custom Data Types](https://github.com/BrightTag/trident-kairosdb-plugin)
 * [Riemann protobuf input for KairosDB](https://github.com/csm/kairosdb-riemann-input)
 
