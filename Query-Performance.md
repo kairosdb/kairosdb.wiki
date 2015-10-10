@@ -28,7 +28,7 @@ How do you know if what you are planning is going to be fast enough?  From our e
 ## Profile Query:
 There are a set of metrics you can use to find out what portion of your query is taking the longest.
 
-**kairosdb.http.request_time** - Measures the entire time it takes to receive, parse and process a query which also includes writing the response to a temp file as json.  You will have to filter on the tag 'request' and set the value to '/datapoints/query'.
+**kairosdb.http.request_time** - Measures the entire time it takes to receive, parse and process a query which also includes writing the response to a temp file as json.  You will have to filter on the tag 'request' and set the value to '/datapoints/query'.  This also includes time waiting in the queue if more than concurrentQueryThreads is running.
 
 **kairosdb.http.query_time** - Measures the time it takes to send the query to the backend and be processed.
 
