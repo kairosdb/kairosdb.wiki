@@ -10,7 +10,8 @@ I want to keep track of all the external libraries and plugins created to suppor
 
 ### Client Libraries
 * [Yammer metrics library plugin for KairosDB](https://github.com/tomvandenberge/metrics-kairosdb)
-* [Python client](https://github.com/pcn/pyKairosDB)
+* [Python client old - seems abandond](https://github.com/pcn/pyKairosDB)
+* [Python client new](https://github.com/FrEaKmAn/kairosdb-python-client)
 * [Java Client](https://github.com/proofpoint/kairosdb-client)
 * [metrics-kairosdb](https://github.com/burtonator/metrics-kairosdb)
 * [node.js KairosDB client](https://www.npmjs.com/package/kairosdb)
