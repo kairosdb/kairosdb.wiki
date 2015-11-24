@@ -1,4 +1,4 @@
-I want to keep track of all the external libraries and plugins created to support or enhance KairosDB
+Page for keeping track of all the external libraries, plugins and integrations created to support or enhance KairosDB
 
 ### KairosDB Plugins
 * [Carbon protocol plugin for KairosDB](https://github.com/kairosdb/kairos-carbon)
