@@ -11,6 +11,7 @@ Trim: Pretty simple really, it just trims off the first, last or both data point
 Save As:  Again pretty simple, it saves the results of the query as a new metric.
 
 Here is how I used these two aggregators to create a poor mans rollup using cron and a bash script.  First the query:
+
 	{
 	  "metrics": [
 		{
@@ -65,6 +66,7 @@ Here is how I used these two aggregators to create a poor mans rollup using cron
 In the above query I wanted to aggregate the total disk space usage over an hour.  Instead of specifying the start and end time I used place holders that my script would swap out at run time.  An important note with the save as aggregator, whatever you group by will also be available as a tag in the new metric.  Because I grouped by host I'll be able to group by host or query by host when using the new rollup metric.
 
 Now for the bash magic:
+
 	#!/bin/bash
 
 	host=kairos.lab.net:8080
