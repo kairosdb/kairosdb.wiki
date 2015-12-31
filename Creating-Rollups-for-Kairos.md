@@ -86,4 +86,4 @@ Now for the bash magic:
 
 I run this script once a week to rollup 7 days of data.  It queries the data for one day at a time.  Swapping out the start and end time as it goes.
 
-Leave a comment if I haven't been clear on any point.
+Put the script in a cron job and now you can query for a years worth of data in just a few seconds.
