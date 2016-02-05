@@ -1,5 +1,3 @@
-# Contribute: Documentation
-
 If you want to contribute to KairosDB documentation, here is a small guide on how to do that. If you have any issues with this tutorial, feel free to [ask a question](https://groups.google.com/forum/#!forum/kairosdb-group) or event improve the guide.
 
 **1. Installing dependencies:** <br/>
