@@ -3,7 +3,7 @@ So we are often asked the question of how many tags is too many or why is the qu
 ## How are tags stored:
 To understand performance you need to understand how tags are stored in Cassandra with Kairos.  For a given metric every tag/value combination is written to a separate partition (using the CQL nomenclature).  The partition key is also written to an index partition based on the metric name.
 
-So for example if I had two tags customer and host and each had two values custA, custB and server1, server2 respectively.  All the data for this metric will be written to 4 partitions and there will be 4 entries in the index.  This assumes that each customer can be on either host.  Now because the data is bucketed by 3 weeks it means that every 3 weeks we will get 4 more entries in the index and the new data will be written to 4 different paritions.
+So for example if I had two tags customer and host and each had three values custA, custB, custC and server1, server2, server3 respectively.  All the data for this metric will be written to 9 partitions and there will be 9 entries in the index.  This assumes that each customer can be on either host.  Now because the data is bucketed by 3 weeks it means that every 3 weeks we will get 9 more entries in the index and the new data will be written to 9 different paritions.
 
 ## What does this mean for writing data?  
 Not much, the number of tag/values do help to spread the data across the Cassandra cluster but has very little effect on how fast Kairos works.
@@ -12,7 +12,7 @@ Not much, the number of tag/values do help to spread the data across the Cassand
 To understand this we need to explain how queries are done.
 Queries are done in two phases.  
 ### Phase 1: 
-Kairos reads the row key index.  The way Kairos is currently written it has to read all the keys for a given time frame.  So in our above example if I were to query a 5 week period that spans two 3 week partitions of data, for this query I'll read 8 keys from the index.   After the keys are read we filter them out based on the tags that are specified in the query, then we are on to phase 2.  
+Kairos reads the row key index.  The way Kairos is currently written it has to read all the keys for a given time frame.  So in our above example if I were to query a 5 week period that spans two 3 week partitions of data, for this query I'll read 18 keys from the index.   After the keys are read we filter them out based on the tags that are specified in the query, then we are on to phase 2.  
 
 ### Phase 2:  
 Kairos fetches the data from the partitions.  Kairos tries to use multi gets so the data is not retrieved from a single partition at at time.
