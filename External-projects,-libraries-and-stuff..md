@@ -41,3 +41,7 @@ Page for keeping track of all the external libraries, plugins and integrations c
 * [The Automation Cloud](http://fg-arc.gi.de/fileadmin/architekturen2014/Goldschmidt_-_The_Automation_Cloud.pdf) - Presentation related to the paper by T. Goldschmidt
 * [OPENSDM – AN OPEN SENSOR DATA MANAGEMENT TOOL](https://www.conftool.pro/hic2014/index.php/HIC2014-1494.pdf?page=downloadPaper&filename=HIC2014-1494.pdf&form_id=1494)
 * [Redefining Power Distribution](http://radar.oreilly.com/2015/03/redefining-power-distribution-using-big-data.html?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+oreilly%2Fradar%2Fatom+%28O%27Reilly+Radar%29) - Doesn't mention KairosDB in the text but the diagram shows Kairos being used.
+
+### External projects that don't fit anywhere else
+* [tscached](https://github.com/zachm/tscached) - A kick butt cache that sits in front of KiarosDB, makes dashboards load 10 - 100 times faster.
+* [ZMon](https://docs.zmon.io/en/latest/intro.html) - A monitor alerting infrastructure build around KairosDB.
