@@ -27,4 +27,4 @@ This contains the name of the metric and an optional tag condition.
 ORDER BY - Default would be to order by time ASC, DESC. The other possibility is to order by value.
 
 ### Examples:
-`SELECT number FROM (collectd.load WHERE 'host = kairos01') BETWEEN 1d, now ALIGN_SAMPLING=true | sum(1m) | avg(1d)
+`SELECT number FROM (collectd.load WHERE 'host = kairos01') BETWEEN 1d, now ALIGN_SAMPLING=true | sum(1m) | avg(1d)`
