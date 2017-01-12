@@ -22,6 +22,7 @@ Page for keeping track of all the external libraries, plugins and integrations c
 * [TCollector - collects system stats](https://github.com/OpenTSDB/tcollector) - uses telnet protocol
 * [Collectd plugin for KairosDB](https://github.com/gregdurham/collectd-kairosdb) - uses telnet or http protocol
 * [Metrics plugin](https://github.com/spinn3r/metrics-kairosdb) - send data from the Metrics Java Library to KairosDB
+* [Fullerite](https://github.com/Yelp/fullerite) - System metric collection framework, built in Kairos support
 
 ### Visualization Tools
 * [Grafana](http://grafana.org/) - A plugin for KairosDB exists (see below)
