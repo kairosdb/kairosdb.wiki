@@ -27,23 +27,19 @@ Basically any tag that you group by will be sent back in with the data.
 ### Upload the new json:
 I then used the following script to upload the new json:
 
-`
-#!/bin/bash
-
-host=http://localhost:8080
-
-if [[ $1 == *gz ]]
-then
-	contentType='application/gzip'
-else
-	contentType='application/json'
-fi
-
-curl --data-binary @$1 --header "Content-Type: $contentType" $host/api/v1/datapoints
-`
+    #!/bin/bash
+    
+    host=http://localhost:8080
+    
+    if [[ $1 == *gz ]]
+    then
+    	contentType='application/gzip'
+    else
+    	contentType='application/json'
+    fi
+    
+    curl --data-binary @$1 --header "Content-Type: $contentType" $host/api/v1/datapoints
 
 This was really swell except the data I exported was double data but was interpreted as long when I inserted it into the new system.  I deleted the data and modified my jq script to force the data type as double:
 
-`
-jq '[.queries[].results[] | {name: .name, tags: (.tags | to_entries | map(select((.value | length)  == 1)) | map({(.key): .value[0]}) | add), datapoints: .values, type: "double"}]'
-`
+    jq '[.queries[].results[] | {name: .name, tags: (.tags | to_entries | map(select((.value | length)  == 1)) | map({(.key): .value[0]}) | add), datapoints: .values, type: "double"}]'
