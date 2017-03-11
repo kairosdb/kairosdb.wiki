@@ -3,7 +3,8 @@ I had a rollup that was created in an old cluster.  Our production system was mo
 ### Export the data with a curl command:
 
 I built a query in the Kairos UI that got the data I needed.  I saved the query to a file and then used the following script to download the entire results to a file:
-`#!/bin/bash
+`
+#!/bin/bash
 
 host=localhost:8080
 
