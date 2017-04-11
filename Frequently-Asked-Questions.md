@@ -19,3 +19,13 @@ This will build the debian package without requiring X11
 Please reference this group conversation for additional context: https://groups.google.com/forum/#!topic/kairosdb-group/nWs84VO-SpY
 
 KiaorsDB stores long and double data separately.  If you don't specify the type of the data when inserting and you insert 10 and then insert 10.0 for the same name, tags and time you will get two data points.  Kairos will interpret the first as a long and the second as a double.
+
+### How do I change the compaction strategy to TimeWindowCompactionStrategy TWCS?
+
+Just like this:
+
+    alter table data_points with compaction = { 'class': 'TimeWindowCompactionStrategy', 'compaction_window_unit': 'HOURS', 'compaction_window_size': 24, 'timestamp_resolution': 'MILLISECONDS'};
+
+    alter table row_key_index with compaction = { 'class': 'TimeWindowCompactionStrategy', 'compaction_window_unit': 'HOURS', 'compaction_window_size': 24, 'timestamp_resolution': 'MILLISECONDS'};
+
+Kaiors stores data using millisecond time resolution so make sure to add that last bit or it gets confused.
