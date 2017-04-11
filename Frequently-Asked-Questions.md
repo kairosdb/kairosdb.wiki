@@ -13,3 +13,9 @@ Creating a debian package first builds an rpm and then uses alien to convert it 
     java make package-deb -D sudo=root_password
 
 This will build the debian package without requiring X11
+
+### Why do I get duplicate data points?
+
+Please reference this group conversation for additional context: https://groups.google.com/forum/#!topic/kairosdb-group/nWs84VO-SpY
+
+KiaorsDB stores long and double data separately.  If you don't specify the type of the data when inserting and you insert 10 and then insert 10.0 for the same name, tags and time you will get two data points.  Kairos will interpret the first as a long and the second as a double.
