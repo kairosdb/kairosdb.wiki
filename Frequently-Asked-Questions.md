@@ -28,4 +28,5 @@ Just like this:
 
     alter table row_key_index with compaction = { 'class': 'TimeWindowCompactionStrategy', 'compaction_window_unit': 'HOURS', 'compaction_window_size': 24, 'timestamp_resolution': 'MILLISECONDS'};
 
-Kaiors stores data using millisecond time resolution so make sure to add that last bit or it gets confused.
+Kairos stores data using millisecond time resolution so make sure to add that last bit or it gets confused.
+
