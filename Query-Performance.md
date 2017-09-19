@@ -15,7 +15,7 @@ Queries are done in two phases.
 Kairos reads the row key index.  The way Kairos is currently written it has to read all the keys for a given time frame.  So in our above example if I were to query a 5 week period that spans two 3 week partitions of data, for this query I'll read 18 keys from the index.   After the keys are read we filter them out based on the tags that are specified in the query, then we are on to phase 2.  
 
 ### Phase 2:  
-Kairos fetches the data from the partitions.  Kairos tries to use multi gets so the data is not retrieved from a single partition at at time.
+Kairos fetches the data from the partitions.  Kairos tries to use multi gets so the data is not retrieved from a single partition at a time.
 
 For phase 1 having a lot of tag/value combinations will adversely effect the query because Kairos has to read more keys back for every query.
 
