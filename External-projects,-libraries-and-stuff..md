@@ -17,6 +17,7 @@ Page for keeping track of all the external libraries, plugins and integrations c
 * [node.js KairosDB client](https://www.npmjs.com/package/kairosdb)
 * [PHP Client](https://github.com/danibrutal/KairosDB-Client)
 * [Client examples in Python](https://github.com/paladini/kairosdb-examples-python)
+* [Golang client](https://github.com/ajityagaty/go-kairosdb)
 
 ### Collector Libraries
 * [TCollector - collects system stats](https://github.com/OpenTSDB/tcollector) - uses telnet protocol
