@@ -8,6 +8,12 @@ Page for keeping track of all the external libraries, plugins and integrations c
 * [Trident KairosDB State - Trident State Implementation for KairosDB](https://github.com/BrightTag/trident-kairosdb) and [trident-kairosdb-plugin - KairosDB Plugin for Storm-Trident Custom Data Types](https://github.com/BrightTag/trident-kairosdb-plugin)
 * [Riemann protobuf input for KairosDB](https://github.com/csm/kairosdb-riemann-input)
 
+### Alternative Backends
+* [Scylla](https://www.scylladb.com) - Fast Cassandra implementation in C that efficiently uses processing power of large multi core machines.
+* [YugaByte](https://www.yugabyte.com) - If you took the best of Cassandra and merged it with the best of HBase that is what you get with YugaByte.  Api compatible with Cassandra and Redis.
+* [Elassandra](https://github.com/strapdata/elassandra) - Elastic search indexes built into Cassandra.
+
+
 ### Client Libraries
 * [Yammer metrics library plugin for KairosDB](https://github.com/tomvandenberge/metrics-kairosdb)
 * [Python client old - seems abandond](https://github.com/pcn/pyKairosDB)
@@ -49,3 +55,4 @@ Page for keeping track of all the external libraries, plugins and integrations c
 * [tscached](https://github.com/zachm/tscached) - A kick butt cache that sits in front of KiarosDB, makes dashboards load 10 - 100 times faster.  [Presentation done at SF Python user group](https://www.youtube.com/watch?v=JkQM90qCsXA)
 * [ZMon](https://docs.zmon.io/en/latest/intro.html) - A monitor alerting infrastructure build around KairosDB.
 * [Time Window Compaction Strategy](https://github.com/jeffjirsa/twcs) - Looks like a better strategy for compacting Kairos data.
+* [SASI](http://www.doanduyhai.com/blog/?p=2058#what_is_sasi) - Extension for Cassandra that indexes SSTables.
