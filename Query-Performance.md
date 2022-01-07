@@ -38,5 +38,7 @@ There are a set of metrics you can use to find out what portion of your query is
 
 Each of the above metrics are reported each time a query is made to the backend.  Each metric is decreasing in the amount of work it is measuring.  So If I want to know how long it takes to read the data out of Cassandra I could take the kairosdb.datastore.query_time and subtract out the key_query_time.
 
-## Future:  
-We have plans to increase the query speed.  Mostly we are looking at ways of reducing the time phase 1 takes.
+## Indexes:  
+In the latest release there is an index feature.  If you have a particular tag that has a high number of values you can create an index on it.  See http://kairosdb.github.io/docs/CassandraSchema.html#tag-indexed-row-keys-column-family and https://github.com/kairosdb/kairosdb/blob/develop/src/main/resources/kairosdb.conf and search for the configuration option tag_indexed_row_key_lookup_metrics
+
+The index will create an additional write when inserting any data for the metric but it will significantly speed up the query if the indexed tag is specified in the query.
