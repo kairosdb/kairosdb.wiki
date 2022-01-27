@@ -10,7 +10,7 @@ Page for keeping track of all the external libraries, plugins and integrations c
 
 ### Alternative Backends
 * [Scylla](https://www.scylladb.com) - Fast Cassandra implementation in C that efficiently uses processing power of large multi core machines.
-* [YugaByte](https://www.yugabyte.com) - If you took the best of Cassandra and merged it with the best of HBase that is what you get with YugaByte.  Api compatible with Cassandra and Redis.
+* [YugabyteDB](https://www.yugabyte.com) - If you took the best of Cassandra and merged it with the best of HBase that is what you get with YugabyteDB.  Api compatible with Cassandra and Redis.
 * [Elassandra](https://github.com/strapdata/elassandra) - Elastic search indexes built into Cassandra.
 
 
