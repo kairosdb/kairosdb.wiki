@@ -57,3 +57,4 @@ Page for keeping track of all the external libraries, plugins and integrations c
 * [Time Window Compaction Strategy](https://github.com/jeffjirsa/twcs) - Looks like a better strategy for compacting Kairos data.
 * [SASI](http://www.doanduyhai.com/blog/?p=2058#what_is_sasi) - Extension for Cassandra that indexes SSTables.
 * [Stratio cassandra-lucene-index](https://github.com/Stratio/cassandra-lucene-index) - Plugin for Cassandra that enables lucene indexes on tables.
+* [Metric aware kairos proxy](https://github.com/iudeen/kairosdb-proxy) - A rust proxy that is aware of metrics and can route to different KairosDB backends accordingly.
